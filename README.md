@@ -2,6 +2,7 @@
 
 A public log of my journey into cybersecurity, with red teaming as my long-term goal. I study **2 hours every day** using only free resources, and I write up what I learn so I can prove it, not just claim it.
 
+# About me
 I'm **Aylia**, a BS student in Cloud Applications Development and Operations at Hamdard University. I also hold an Associate Degree in Computer Science.
 
 - Background in Python scripting, Linux, and cybersecurity fundamentals
